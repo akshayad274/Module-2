@@ -43,7 +43,7 @@ for i in range(n):
     print()
 ```
 ## Sample Output
-<img width="637" height="293" alt="image" src="https://github.com/user-attachments/assets/a01c08f5-63d3-4ef1-ba48-2ebe0b18e2b4" />
+<img width="630" height="283" alt="image" src="https://github.com/user-attachments/assets/9da63f17-d8b6-4a65-a5bf-d0895f31528d" />
 
 
 ## Result
